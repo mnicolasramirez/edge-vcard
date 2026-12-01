@@ -21,6 +21,6 @@
   "devDependencies": {
     "@resvg/resvg-js": "2.6.2",
     "wrangler": "^4.152.0",
-    "zxing-wasm": "3.1.6"
+    "zxing-wasm": "3.1.8"
   }
 }
